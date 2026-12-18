@@ -379,6 +379,9 @@
                 <include name="servoy_headless_client_*.jar"/>
                 <include name="jakarta.servlet-api_*.jar"/>
                 <include name="org.apache.commons.commons-codec_*.jar"/>
+                <include name="org.apache.commons.commons-dbcp2_*.jar"/>
+                <include name="org.apache.commons.commons-collections4_*.jar"/>
+                <include name="org.apache.logging.log4j.jakarta.web_*.jar"/>
             </fileset>
         </path>
     </target>
