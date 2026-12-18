@@ -363,6 +363,19 @@
             <fileset dir="${servoy.developer.dir}/plugins">
                 <include name="org.junit*4*/junit*.jar"/>
                 <include name="org.eclipse.jetty.servlet-api_*.jar" />
+                <!-- Servoy 2026.03 removed these from application_server/lib.
+                     LoggerFactory is now only in developer/plugins/slf4j.api_*.jar.
+                     On previous versions, the lib copies are listed above and stay first. -->
+                <include name="slf4j.api_*.jar"/>
+                <include name="org.apache.logging.log4j.api_*.jar"/>
+                <include name="org.apache.logging.log4j.core_*.jar"/>
+                <include name="org.apache.logging.log4j.slf4j2.impl_*.jar"/>
+                <include name="j2db_log4j_*.jar"/>
+                <include name="j2db_server_*.jar"/>
+                <include name="servoy_shared_*.jar"/>
+                <include name="servoy_base_*.jar"/>
+                <include name="servoy_smart_client_*.jar"/>
+                <include name="org.eclipse.dltk.javascript.rhino_*.jar"/>
             </fileset>
         </path>
     </target>
