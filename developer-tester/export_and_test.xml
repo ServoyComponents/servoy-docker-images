@@ -378,6 +378,7 @@
                 <include name="org.eclipse.dltk.javascript.rhino_*.jar"/>
                 <include name="servoy_headless_client_*.jar"/>
                 <include name="jakarta.servlet-api_*.jar"/>
+                <include name="org.apache.commons.commons-codec_*.jar"/>
             </fileset>
         </path>
     </target>
