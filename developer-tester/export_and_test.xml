@@ -366,48 +366,26 @@
                 <!-- Servoy 2026.03 removed these from application_server/lib.
                      LoggerFactory is now only in developer/plugins/slf4j.api_*.jar.
                      On previous versions, the lib copies are listed above and stay first. -->
-                <include name="slf4j.api_*.jar"/>
-                <include name="org.apache.logging.log4j.api_*.jar"/>
-                <include name="org.apache.logging.log4j.core_*.jar"/>
-                <include name="org.apache.logging.log4j.slf4j2.impl_*.jar"/>
-                <include name="j2db_log4j_*.jar"/>
-                <include name="j2db_server_*.jar"/>
-                <include name="servoy_shared_*.jar"/>
-                <include name="servoy_base_*.jar"/>
-                <include name="servoy_smart_client_*.jar"/>
-                <include name="org.eclipse.dltk.javascript.rhino_*.jar"/>
-                <include name="servoy_headless_client_*.jar"/>
-                <include name="jakarta.servlet-api_*.jar"/>
-                <include name="org.apache.commons.commons-codec_*.jar"/>
-                <include name="org.apache.commons.commons-dbcp2_*.jar"/>
-                <include name="org.apache.commons.commons-collections4_*.jar"/>
-                <include name="org.apache.logging.log4j.jakarta.web_*.jar"/>
-                <include name="org.apache.commons.commons-io_*.jar"/>
-                <include name="org.apache.commons.commons-logging_*.jar"/>
-                <include name="org.apache.commons.commons-fileupload2-core_*.jar"/>
-                <include name="org.apache.commons.commons-fileupload2-jakarta-servlet6_*.jar"/>
-                <include name="org.apache.commons.logging_*.jar"/>
-                <include name="org.apache.commons.lang3_*.jar"/>
-                <include name="org.apache.httpcomponents.httpclient_*.jar"/>
-                <include name="org.apache.httpcomponents.httpcore_*.jar"/>
-                <include name="wrapped.org.dom4j.dom4j_*.jar"/>
-                <include name="org.hibernate.orm.core_*.jar"/>
-                <include name="org.hibernate.common.hibernate-commons-annotations_*.jar"/>
-                <include name="org.jboss.logging.jboss-logging_*.jar"/>
-                <include name="javax.persistence-api_*.jar"/>
-                <include name="javax.transaction_*.jar"/>
-                <include name="javax.activation_*.jar"/>
-                <include name="jakarta.mail-api_*.jar"/>
-                <include name="org.antlr.runtime_*.jar"/>
-                <include name="jabsorb_*.jar"/>
-                <include name="org.jsoup_*.jar"/>
-                <include name="org.yaml.snakeyaml_*.jar"/>
-                <include name="xstream_*.jar"/>
-                <include name="com.google.guava_*.jar"/>
-                <include name="com.google.guava.failureaccess_*.jar"/>
-                <include name="net.bytebuddy.byte-buddy_*.jar"/>
-                <include name="wrapped.de.rtner.PBKDF2_*.jar"/>
-                <include name="com.github.ua-parser.uap-java_*.jar"/>
+                <include name="com.google.guava_*.jar" />
+                <include name="jabsorb_*.jar" />
+                <include name="j2db_server_*.jar" />
+                <include name="jakarta.servlet-api_*.jar" />
+                <include name="javax.persistence-api_*.jar" />
+                <include name="javax.transaction_*.jar" />
+                <include name="net.bytebuddy.byte-buddy_*.jar" />
+                <include name="org.apache.commons.commons-codec_*.jar" />
+                <include name="org.apache.commons.commons-dbcp2_*.jar" />
+                <include name="org.apache.commons.commons-fileupload2-core_*.jar" />
+                <include name="org.apache.commons.commons-logging_*.jar" />
+                <include name="org.apache.commons.commons-pool2_*.jar" />
+                <include name="org.apache.logging.log4j.*.jar" />
+                <include name="org.eclipse.dltk.javascript.rhino_*.jar" />
+                <include name="org.hibernate.orm.core_*.Servoy*.jar" />
+                <include name="org.jboss.logging.jboss-logging_*.jar" />
+                <include name="servoy_base_*.jar" />
+                <include name="servoy_headless_client_*.jar" />
+                <include name="servoy_shared_*.jar" />
+                <include name="slf4j.api_*.jar" />
             </fileset>
         </path>
     </target>
